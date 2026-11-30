@@ -1,4 +1,5 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "prConcurrentLimit": 20
+  "prConcurrentLimit": 20,
+  "prHourlyLimit": 10
 }
